@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "links": {
+    "https://auditor.ar.gov/": {
+      "kind": "ok",
+      "finalHost": "auditor.ar.gov"
+    },
+    "https://azdor.gov/unclaimed-property/": {
+      "kind": "blocked",
+      "finalHost": "azdor.gov"
+    },
+    "https://budget.hawaii.gov/finance/unclaimedproperty/": {
+      "kind": "ok",
+      "finalHost": "budget.hawaii.gov"
+    },
+    "https://cash.sd.gov/": {
+      "kind": "ok",
+      "finalHost": "cash.sd.gov"
+    },
+    "https://claimyourcashfl.gov/": {
+      "kind": "ok",
+      "finalHost": "claimyourcashfl.gov"
+    },
+    "https://closedbanks.fdic.gov/funds/": {
+      "kind": "ok",
+      "finalHost": "closedbanks.fdic.gov"
+    },
+    "https://com.ohio.gov/unfd/": {
+      "kind": "ok",
+      "finalHost": "com.ohio.gov"
+    },
+    "https://ctbiglist.gov/": {
+      "kind": "ok",
+      "finalHost": "ctbiglist.gov"
+    },
+    "https://dor.georgia.gov/unclaimed-property": {
+      "kind": "ok",
+      "finalHost": "dor.georgia.gov"
+    },
+    "https://eapps.naic.org/life-policy-locator/#/welcome": {
+      "kind": "blocked",
+      "finalHost": "eapps.naic.org"
+    },
+    "https://entp.hud.gov/dsrs/refunds/": {
+      "kind": "error",
+      "finalHost": ""
+    },
+    "https://icash.illinoistreasurer.gov/": {
+      "kind": "ok",
+      "finalHost": "icash.illinoistreasurer.gov"
+    },
+    "https://indianaunclaimed.gov/": {
+      "kind": "blocked",
+      "finalHost": "indianaunclaimed.gov"
+    },
+    "https://kansascash.ks.gov/": {
+      "kind": "ok",
+      "finalHost": "kansascash.ks.gov"
+    },
+    "https://lacashclaim.org/": {
+      "kind": "ok",
+      "finalHost": "lacashclaim.org"
+    },
+    "https://lostandfound.dol.gov/": {
+      "kind": "blocked",
+      "finalHost": "lostandfound.dol.gov"
+    },
+    "https://mn.gov/commerce/consumers/your-money/find-missing-money/": {
+      "kind": "error",
+      "finalHost": ""
+    },
+    "https://mycash.utah.gov/": {
+      "kind": "ok",
+      "finalHost": "mycash.utah.gov"
+    },
+    "https://oklahoma.gov/treasurer/unclaimed-property.html": {
+      "kind": "ok",
+      "finalHost": "oklahoma.gov"
+    },
+    "https://revenue.mt.gov/": {
+      "kind": "ok",
+      "finalHost": "revenue.mt.gov"
+    },
+    "https://sco.ca.gov/upd_msg.html": {
+      "kind": "ok",
+      "finalHost": "sco.ca.gov"
+    },
+    "https://southdakota.findyourunclaimedproperty.com/": {
+      "kind": "ok",
+      "finalHost": "southdakota.findyourunclaimedproperty.com"
+    },
+    "https://statetreasurer.wyo.gov/unclaimed-property/": {
+      "kind": "ok",
+      "finalHost": "statetreasurer.wyo.gov"
+    },
+    "https://treasurer.mo.gov/UnclaimedProperty/en/": {
+      "kind": "ok",
+      "finalHost": "treasurer.mo.gov"
+    },
+    "https://treasurer.nebraska.gov/up/": {
+      "kind": "error",
+      "finalHost": ""
+    },
+    "https://treasurer.sc.gov/what-we-do/for-citizens/unclaimed-property-program/": {
+      "kind": "ok",
+      "finalHost": "treasurer.sc.gov"
+    },
+    "https://treasury.ky.gov/Pages/index.aspx": {
+      "kind": "blocked",
+      "finalHost": "treasury.ky.gov"
+    },
+    "https://treasury.ms.gov/for-citizens/unclaimed-property/": {
+      "kind": "ok",
+      "finalHost": "treasury.ms.gov"
+    },
+    "https://treasury.tn.gov/Unclaimed-Property/Claim-Unclaimed-Property/Find-Your-Missing-Money": {
+      "kind": "error",
+      "finalHost": ""
+    },
+    "https://ucp.dor.wa.gov/": {
+      "kind": "ok",
+      "finalHost": "ucp.dor.wa.gov"
+    },
+    "https://unclaimed.alabama.gov/": {
+      "kind": "ok",
+      "finalHost": "unclaimed.alabama.gov"
+    },
+    "https://unclaimed.oregon.gov/": {
+      "kind": "ok",
+      "finalHost": "unclaimed.oregon.gov"
+    },
+    "https://unclaimedproperty.alaska.gov/": {
+      "kind": "ok",
+      "finalHost": "unclaimedproperty.alaska.gov"
+    },
+    "https://unclaimedproperty.colorado.gov/": {
+      "kind": "ok",
+      "finalHost": "unclaimedproperty.colorado.gov"
+    },
+    "https://unclaimedproperty.dc.gov/": {
+      "kind": "ok",
+      "finalHost": "unclaimedproperty.dc.gov"
+    },
+    "https://unclaimedproperty.delaware.gov/": {
+      "kind": "ok",
+      "finalHost": "unclaimedproperty.delaware.gov"
+    },
+    "https://unclaimedproperty.michigan.gov/": {
+      "kind": "ok",
+      "finalHost": "unclaimedproperty.michigan.gov"
+    },
+    "https://wvtreasury.gov/": {
+      "kind": "ok",
+      "finalHost": "wvtreasury.gov"
+    },
+    "https://www.claimitmd.gov/": {
+      "kind": "ok",
+      "finalHost": "www.claimitmd.gov"
+    },
+    "https://www.claimittexas.gov/": {
+      "kind": "ok",
+      "finalHost": "www.claimittexas.gov"
+    },
+    "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/fact-sheets/retirement-savings-lost-and-found-information-collection-request": {
+      "kind": "blocked",
+      "finalHost": "www.dol.gov"
+    },
+    "https://www.findmassmoney.gov/": {
+      "kind": "ok",
+      "finalHost": "www.findmassmoney.gov"
+    },
+    "https://www.findnhmoney.gov/": {
+      "kind": "ok",
+      "finalHost": "www.findnhmoney.gov"
+    },
+    "https://www.findrimoney.gov/": {
+      "kind": "ok",
+      "finalHost": "www.findrimoney.gov"
+    },
+    "https://www.insurance.va.gov/UnclaimedFunds": {
+      "kind": "ok",
+      "finalHost": "www.insurance.va.gov"
+    },
+    "https://www.iowatreasurer.gov/for-citizens/great-iowa-treasure-hunt": {
+      "kind": "ok",
+      "finalHost": "www.iowatreasurer.gov"
+    },
+    "https://www.irs.gov/filing/time-you-can-claim-a-credit-or-refund": {
+      "kind": "ok",
+      "finalHost": "www.irs.gov"
+    },
+    "https://www.irs.gov/newsroom/time-is-running-out-to-claim-1-point-2-billion-in-refunds-for-tax-year-2022-taxpayers-face-april-15-deadline": {
+      "kind": "ok",
+      "finalHost": "www.irs.gov"
+    },
+    "https://www.land.nd.gov/UnclaimedProperty/": {
+      "kind": "error",
+      "finalHost": ""
+    },
+    "https://www.maineunclaimedproperty.gov/": {
+      "kind": "ok",
+      "finalHost": "www.maineunclaimedproperty.gov"
+    },
+    "https://www.missingmoney.com/": {
+      "kind": "blocked",
+      "finalHost": "missingmoney.com"
+    },
+    "https://www.nccash.gov/": {
+      "kind": "ok",
+      "finalHost": "www.nccash.gov"
+    },
+    "https://www.ncua.gov/support-services/conservatorships-liquidations/unclaimed-deposits": {
+      "kind": "ok",
+      "finalHost": "ncua.gov"
+    },
+    "https://www.nevadatreasurer.gov/Unclaimed_Property/UP_Home/": {
+      "kind": "ok",
+      "finalHost": "www.nevadatreasurer.gov"
+    },
+    "https://www.nj.gov/treasury/unclaimed-property/": {
+      "kind": "ok",
+      "finalHost": "www.nj.gov"
+    },
+    "https://www.oktreasure.com/": {
+      "kind": "error",
+      "finalHost": ""
+    },
+    "https://www.osc.ny.gov/ouf/index.htm": {
+      "kind": "blocked",
+      "finalHost": "www.osc.ny.gov"
+    },
+    "https://www.patreasury.gov/": {
+      "kind": "ok",
+      "finalHost": "www.patreasury.gov"
+    },
+    "https://www.pbgc.gov/wr/find-unclaimed-retirement-benefits": {
+      "kind": "ok",
+      "finalHost": "www.pbgc.gov"
+    },
+    "https://www.revenue.wi.gov/Pages/UnclaimedProperty/Home.aspx": {
+      "kind": "error",
+      "finalHost": ""
+    },
+    "https://www.tax.newmexico.gov/individuals/what-is-unclaimed-property/search-unclaimed-property/": {
+      "kind": "ok",
+      "finalHost": "www.tax.newmexico.gov"
+    },
+    "https://www.treasury.la.gov/divisions": {
+      "kind": "ok",
+      "finalHost": "www.treasury.la.gov"
+    },
+    "https://www.treasurydirect.gov/savings-bonds/manage-bonds/lost-stolen-destroyed-ee-or-i-bonds/": {
+      "kind": "ok",
+      "finalHost": "www.treasurydirect.gov"
+    },
+    "https://www.treasurydirect.gov/savings-bonds/treasury-hunt/": {
+      "kind": "ok",
+      "finalHost": "www.treasurydirect.gov"
+    },
+    "https://www.usa.gov/unclaimed-money": {
+      "kind": "ok",
+      "finalHost": "www.usa.gov"
+    },
+    "https://www.vamoneysearch.gov/": {
+      "kind": "ok",
+      "finalHost": "www.vamoneysearch.gov"
+    },
+    "https://www.vermonttreasurer.gov/content/unclaimed-property": {
+      "kind": "ok",
+      "finalHost": "www.vermonttreasurer.gov"
+    },
+    "https://yourmoney.idaho.gov/": {
+      "kind": "ok",
+      "finalHost": "yourmoney.idaho.gov"
+    }
+  }
+}

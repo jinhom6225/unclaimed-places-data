@@ -1,0 +1,105 @@
+name: link-check
+
+# Weekly link check (plan Task 1.3, D-H12): every url and sourceUrl in
+# places.json gets a status-only request. missing (404/410) and error (5xx,
+# network) are reported every week until fixed; other kinds only when the
+# kind or the final redirect host changed from state/link_baseline.json.
+# The new baseline is committed (state/ only). One Telegram message
+# "[Unclaimed] 링크 변화 N건" is sent when something changed, nothing when
+# all is the same, and a short failure notice when the run fails.
+# Secrets: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID (if unset the message is only
+# printed in the log). tools/link_check.py caps the text at 3000 characters,
+# so it is sent as is. Never turn on shell tracing here.
+
+on:
+  schedule:
+    - cron: "27 0 * * 1"  # Monday 09:27 KST (Monday 00:27 UTC)
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: link-check
+  cancel-in-progress: false
+
+jobs:
+  link-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - name: Check out
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+
+      - name: Unit tests
+        run: python -I -m unittest discover -s tests
+
+      - name: Check links
+        run: python -I tools/link_check.py places.json --message-file "${RUNNER_TEMP}/links.txt" --write-baseline
+
+      # The token reaches git only in this step, as a per-command header
+      # (checkout does not persist credentials).
+      - name: Commit changes
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git add state/link_baseline.json
+          if git diff --cached --quiet -- state; then
+            echo "state: no changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(state): update link baseline"
+          auth="$(printf 'x-access-token:%s' "${GH_TOKEN}" | base64 | tr -d '\n')"
+          echo "::add-mask::${auth}"
+          git_auth() {
+            git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic ${auth}" "$@"
+          }
+          for attempt in 1 2 3; do
+            if git_auth pull --rebase origin "${GITHUB_REF_NAME}" \
+              && git_auth push origin "HEAD:${GITHUB_REF_NAME}"; then
+              exit 0
+            fi
+            echo "push attempt ${attempt} failed"
+            git rebase --abort 2>/dev/null || true
+            sleep $((attempt * 5))
+          done
+          exit 1
+
+      - name: Telegram notice
+        if: always()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          STATUS: ${{ job.status }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          message_file="${RUNNER_TEMP}/links.txt"
+          if [ "${STATUS}" != "success" ]; then
+            text="$(printf '❌ [Unclaimed] 링크 점검 실패 (%s)\n%s' "${STATUS}" "${RUN_URL}")"
+          elif [ -f "${message_file}" ]; then
+            text="$(cat "${message_file}")"
+          else
+            echo "No link changes; nothing to send."
+            exit 0
+          fi
+          echo "${text}"
+          if [ -z "${TELEGRAM_BOT_TOKEN}" ] || [ -z "${TELEGRAM_CHAT_ID}" ]; then
+            echo "::warning::TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID is not set; Telegram notices are off"
+            exit 0
+          fi
+          curl --silent --show-error --fail --max-time 15 -o /dev/null \
+            -d "chat_id=${TELEGRAM_CHAT_ID}" --data-urlencode "text=${text}" \
+            "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            || echo "::warning::Telegram send failed"

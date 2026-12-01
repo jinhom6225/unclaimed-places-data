@@ -33,7 +33,7 @@ import ssl
 import sys
 from pathlib import Path
 from typing import Callable
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import quote, urljoin, urlsplit
 
 # The plan's generic name, in the usual "compatible" bot form: com.ohio.gov
 # answers a bare "unclaimed-places-link-check/1.0" with 404 but this form
@@ -87,6 +87,17 @@ def http_request(method: str, url: str) -> tuple[int, str | None]:
         conn.close()  # the body is never read
 
 
+# Characters left as they are when a redirect target is re-encoded: URL
+# delimiters, sub-delimiters and "%" (already-encoded text stays the same).
+_URL_SAFE = ":/?#[]@!$&'()*+,;=%~"
+
+
+def next_url(current: str, location: str) -> str:
+    """The absolute redirect target with spaces and other unsafe bytes
+    percent-encoded (some bot shields echo the User-Agent into Location)."""
+    return quote(urljoin(current, location.strip()), safe=_URL_SAFE)
+
+
 def fetch_status(url: str, request: Request = http_request) -> tuple[int, str]:
     """(final status, final host); (0, "") on a network error."""
     current = url
@@ -96,7 +107,7 @@ def fetch_status(url: str, request: Request = http_request) -> tuple[int, str]:
             if status in (405, 501):
                 status, location = request("GET", current)
             if 300 <= status < 400 and location and hops < MAX_REDIRECTS:
-                current = urljoin(current, location)
+                current = next_url(current, location)
                 continue
             return status, host_of(current)
     except (OSError, http.client.HTTPException, ValueError):

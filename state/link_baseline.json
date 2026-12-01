@@ -66,8 +66,8 @@
       "finalHost": "lostandfound.dol.gov"
     },
     "https://mn.gov/commerce/consumers/your-money/find-missing-money/": {
-      "kind": "error",
-      "finalHost": ""
+      "kind": "ok",
+      "finalHost": "validate.perfdrive.com"
     },
     "https://mycash.utah.gov/": {
       "kind": "ok",

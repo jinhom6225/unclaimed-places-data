@@ -127,6 +127,15 @@ class FetchTest(unittest.TestCase):
         })
         self.assertEqual(link_check.fetch_status(A, request=request), (200, "new.example.gov"))
 
+    def test_redirect_target_with_space_is_percent_encoded(self):
+        # mn.gov's bot shield echoes the User-Agent into Location unencoded.
+        request, calls = self.fake({
+            ("HEAD", A): (302, "http://c.example.com/v/?sst=Mozilla/5.0 (compatible; x/1.0)&k=1"),
+            ("HEAD", "http://c.example.com/v/?sst=Mozilla/5.0%20(compatible;%20x/1.0)&k=1"): (200, None),
+        })
+        self.assertEqual(link_check.fetch_status(A, request=request), (200, "c.example.com"))
+        self.assertEqual(len(calls), 2)
+
     def test_more_than_five_redirects_stops_as_redirect(self):
         answers = {("HEAD", f"https://r.example.gov/{n}"): (302, f"/{n + 1}") for n in range(10)}
         request, calls = self.fake(answers)

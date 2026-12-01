@@ -87,6 +87,28 @@ class ValidateTest(unittest.TestCase):
         d["places"].append(place("st-zz", state="ZZ"))
         self.assertFails(d, "unknown state")
 
+    # The app cleans text (drops invisible/format characters, turns \t \r \n
+    # into spaces) before it checks it; CI must reject what the app rejects.
+    def test_banned_word_hidden_by_soft_hyphen_is_an_error(self):
+        d = minimal_doc()
+        find(d, "st-ca")["who"] = "Free ca\u00adsh for everyone"
+        self.assertFails(d, "banned wording")
+
+    def test_invisible_only_text_is_empty(self):
+        d = minimal_doc()
+        find(d, "st-ca")["need"] = "\u200b"
+        self.assertFails(d, "need must be a non-empty string")
+
+    def test_banned_phrase_split_by_line_break_is_an_error(self):
+        d = minimal_doc()
+        find(d, "st-ca")["who"] = "Not free\r\nmoney"
+        self.assertFails(d, "banned wording")
+
+    def test_float_schema_version_is_an_error(self):
+        d = minimal_doc()
+        d["schemaVersion"] = 1.0
+        self.assertFails(d, "schemaVersion must be")
+
     def test_http_url_is_an_error(self):
         d = minimal_doc()
         find(d, "st-ca")["url"] = "http://sco.ca.gov/"

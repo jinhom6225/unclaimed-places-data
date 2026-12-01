@@ -124,6 +124,21 @@ BANNED_RE = re.compile(
 )
 
 
+# Same cleaning as the app's cleanText (lib/data/parsing, _controls/_breaks):
+# drop invisible and format characters, turn tab/CR/LF into spaces. Checks
+# run on the cleaned text so CI rejects exactly what the app rejects.
+_CONTROLS = re.compile(
+    "[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F-\u009F\u00AD\u034F"
+    "\u061C\u180E\u200B\u200E\u200F\u2028\u2029\u202A-\u202E\u2060-\u2064"
+    "\u2066-\u2069\uFEFF\uFFF9-\uFFFB\U000E0000-\U000E007F\ud800-\udfff]"
+)
+_BREAKS = re.compile("[\t\n\r]")
+
+
+def clean_text(text: str) -> str:
+    return _BREAKS.sub(" ", _CONTROLS.sub("", text))
+
+
 def banned_word(text: str) -> str | None:
     match = BANNED_RE.search(text)
     return match.group(0) if match else None
@@ -171,13 +186,14 @@ def url_problem(key: str, url: object) -> str | None:
 
 
 def text_problems(key: str, value: object) -> list[str]:
-    if not isinstance(value, str) or not value.strip():
+    if not isinstance(value, str) or not clean_text(value).strip():
         return [f"{key} must be a non-empty string"]
+    text = clean_text(value)
     problems = []
     limit = TEXT_LIMITS[key]
-    if len(value) > limit:
-        problems.append(f"{key} longer than {limit} chars ({len(value)})")
-    word = banned_word(value)
+    if len(text) > limit:
+        problems.append(f"{key} longer than {limit} chars ({len(text)})")
+    word = banned_word(text)
     if word is not None:
         problems.append(f"{key} has banned wording {word!r}")
     return problems
@@ -225,7 +241,7 @@ def root_problems(doc: dict, today: _dt.date) -> list[str]:
     extra = set(doc) - {"schemaVersion", "generatedAt", "places"}
     if extra:
         problems.append(f"unknown keys {sorted(extra)}")
-    if doc.get("schemaVersion") != SCHEMA_VERSION or isinstance(doc.get("schemaVersion"), bool):
+    if type(doc.get("schemaVersion")) is not int or doc.get("schemaVersion") != SCHEMA_VERSION:
         problems.append(f"schemaVersion must be {SCHEMA_VERSION}")
     generated = doc.get("generatedAt")
     if not isinstance(generated, str) or not GENERATED_AT_RE.match(generated):

@@ -6,7 +6,7 @@
       "finalHost": "auditor.ar.gov"
     },
     "https://azdor.gov/unclaimed-property/": {
-      "kind": "blocked",
+      "kind": "ok",
       "finalHost": "azdor.gov"
     },
     "https://budget.hawaii.gov/finance/unclaimedproperty/": {
@@ -42,16 +42,16 @@
       "finalHost": "eapps.naic.org"
     },
     "https://entp.hud.gov/dsrs/refunds/": {
-      "kind": "error",
-      "finalHost": ""
+      "kind": "ok",
+      "finalHost": "entp.hud.gov"
     },
     "https://icash.illinoistreasurer.gov/": {
       "kind": "ok",
       "finalHost": "icash.illinoistreasurer.gov"
     },
     "https://indianaunclaimed.gov/": {
-      "kind": "blocked",
-      "finalHost": "indianaunclaimed.gov"
+      "kind": "ok",
+      "finalHost": "www.indianaunclaimed.gov"
     },
     "https://kansascash.ks.gov/": {
       "kind": "ok",
@@ -62,12 +62,12 @@
       "finalHost": "lacashclaim.org"
     },
     "https://lostandfound.dol.gov/": {
-      "kind": "blocked",
+      "kind": "ok",
       "finalHost": "lostandfound.dol.gov"
     },
     "https://mn.gov/commerce/consumers/your-money/find-missing-money/": {
       "kind": "ok",
-      "finalHost": "validate.perfdrive.com"
+      "finalHost": "mn.gov"
     },
     "https://mycash.utah.gov/": {
       "kind": "ok",
@@ -98,15 +98,15 @@
       "finalHost": "treasurer.mo.gov"
     },
     "https://treasurer.nebraska.gov/up/": {
-      "kind": "error",
-      "finalHost": ""
+      "kind": "ok",
+      "finalHost": "treasurer.nebraska.gov"
     },
     "https://treasurer.sc.gov/what-we-do/for-citizens/unclaimed-property-program/": {
       "kind": "ok",
       "finalHost": "treasurer.sc.gov"
     },
     "https://treasury.ky.gov/Pages/index.aspx": {
-      "kind": "blocked",
+      "kind": "ok",
       "finalHost": "treasury.ky.gov"
     },
     "https://treasury.ms.gov/for-citizens/unclaimed-property/": {
@@ -114,8 +114,8 @@
       "finalHost": "treasury.ms.gov"
     },
     "https://treasury.tn.gov/Unclaimed-Property/Claim-Unclaimed-Property/Find-Your-Missing-Money": {
-      "kind": "error",
-      "finalHost": ""
+      "kind": "ok",
+      "finalHost": "treasury.tn.gov"
     },
     "https://ucp.dor.wa.gov/": {
       "kind": "ok",
@@ -194,8 +194,8 @@
       "finalHost": "www.irs.gov"
     },
     "https://www.land.nd.gov/UnclaimedProperty/": {
-      "kind": "error",
-      "finalHost": ""
+      "kind": "ok",
+      "finalHost": "unclaimedproperty.nd.gov"
     },
     "https://www.maineunclaimedproperty.gov/": {
       "kind": "ok",
@@ -210,12 +210,12 @@
       "finalHost": "www.nccash.gov"
     },
     "https://www.ncua.gov/support-services/conservatorships-liquidations/unclaimed-deposits": {
-      "kind": "ok",
-      "finalHost": "ncua.gov"
+      "kind": "error",
+      "finalHost": ""
     },
     "https://www.nevadatreasurer.gov/Unclaimed_Property/UP_Home/": {
       "kind": "ok",
-      "finalHost": "www.nevadatreasurer.gov"
+      "finalHost": "www.nevadatreasurer.nv.gov"
     },
     "https://www.nj.gov/treasury/unclaimed-property/": {
       "kind": "ok",
@@ -226,7 +226,7 @@
       "finalHost": ""
     },
     "https://www.osc.ny.gov/ouf/index.htm": {
-      "kind": "blocked",
+      "kind": "ok",
       "finalHost": "www.osc.ny.gov"
     },
     "https://www.patreasury.gov/": {
@@ -238,8 +238,8 @@
       "finalHost": "www.pbgc.gov"
     },
     "https://www.revenue.wi.gov/Pages/UnclaimedProperty/Home.aspx": {
-      "kind": "error",
-      "finalHost": ""
+      "kind": "ok",
+      "finalHost": "www.revenue.wi.gov"
     },
     "https://www.tax.newmexico.gov/individuals/what-is-unclaimed-property/search-unclaimed-property/": {
       "kind": "ok",

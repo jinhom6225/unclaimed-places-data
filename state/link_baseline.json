@@ -210,8 +210,8 @@
       "finalHost": "www.nccash.gov"
     },
     "https://www.ncua.gov/support-services/conservatorships-liquidations/unclaimed-deposits": {
-      "kind": "error",
-      "finalHost": ""
+      "kind": "ok",
+      "finalHost": "ncua.gov"
     },
     "https://www.nevadatreasurer.gov/Unclaimed_Property/UP_Home/": {
       "kind": "ok",
@@ -238,8 +238,8 @@
       "finalHost": "www.pbgc.gov"
     },
     "https://www.revenue.wi.gov/Pages/UnclaimedProperty/Home.aspx": {
-      "kind": "error",
-      "finalHost": ""
+      "kind": "ok",
+      "finalHost": "www.revenue.wi.gov"
     },
     "https://www.tax.newmexico.gov/individuals/what-is-unclaimed-property/search-unclaimed-property/": {
       "kind": "ok",

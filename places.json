@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T07:44:45Z",
+  "generatedAt": "2026-12-30T08:07:59Z",
   "places": [
     {
       "id": "st-al",
@@ -672,7 +672,7 @@
       "order": 1,
       "title": "Tax refunds from years you did not file",
       "who": "People who had tax withheld but did not file a federal return in the last 3 years.",
-      "need": "File that year's Form 1040 within 3 years of its due date. The IRS may hold the refund or apply it to debts.",
+      "need": "File that year's Form 1040 within 3 years of its due date.",
       "url": "https://www.irs.gov/filing/time-you-can-claim-a-credit-or-refund",
       "sourceUrl": "https://www.irs.gov/filing/time-you-can-claim-a-credit-or-refund",
       "lastVerified": "2026-12-30",
@@ -698,7 +698,7 @@
       "order": 4,
       "title": "Deposits at failed banks",
       "who": "People who had money at a bank that failed.",
-      "need": "Your name or a check number on the FDIC site. After 18 months, unclaimed deposits may move to your state.",
+      "need": "Your name or a check number on the FDIC site.",
       "url": "https://closedbanks.fdic.gov/funds/",
       "sourceUrl": "https://closedbanks.fdic.gov/funds/",
       "lastVerified": "2026-12-30",
@@ -737,7 +737,7 @@
       "order": 9,
       "title": "Lost or destroyed savings bonds",
       "who": "Owners of paper U.S. savings bonds that were lost, stolen, or destroyed.",
-      "need": "File FS Form 1048 with the Treasury. The old bond search tool closed on Sep 30, 2025.",
+      "need": "File FS Form 1048 with the Treasury.",
       "url": "https://www.treasurydirect.gov/savings-bonds/manage-bonds/lost-stolen-destroyed-ee-or-i-bonds/",
       "sourceUrl": "https://www.treasurydirect.gov/savings-bonds/manage-bonds/lost-stolen-destroyed-ee-or-i-bonds/",
       "lastVerified": "2026-12-30",

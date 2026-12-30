@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T07:13:54Z",
+  "generatedAt": "2026-12-30T07:44:45Z",
   "places": [
     {
       "id": "st-al",
@@ -666,19 +666,6 @@
       "status": "ok"
     },
     {
-      "id": "missingmoney",
-      "scope": "federal",
-      "state": null,
-      "order": 0,
-      "title": "Many states at once",
-      "who": "Most states (not all) — also check each state's own site.",
-      "need": "Your name and the states you lived in. A multi-state search backed by NAUPA; claims go to each state.",
-      "url": "https://www.missingmoney.com/",
-      "sourceUrl": "https://www.missingmoney.com/",
-      "lastVerified": "2026-12-02",
-      "status": "ok"
-    },
-    {
       "id": "irs-unclaimed-refunds",
       "scope": "federal",
       "state": null,
@@ -688,19 +675,6 @@
       "need": "File that year's Form 1040 within 3 years of its due date. The IRS may hold the refund or apply it to debts.",
       "url": "https://www.irs.gov/filing/time-you-can-claim-a-credit-or-refund",
       "sourceUrl": "https://www.irs.gov/filing/time-you-can-claim-a-credit-or-refund",
-      "lastVerified": "2026-12-30",
-      "status": "ok"
-    },
-    {
-      "id": "dol-retirement-lost-found",
-      "scope": "federal",
-      "state": null,
-      "order": 2,
-      "title": "Old workplace retirement plans",
-      "who": "People who left a private employer or union plan, such as a 401(k) or a pension.",
-      "need": "A Login.gov account with ID check. The Labor Department database lists plan contacts, not balances.",
-      "url": "https://lostandfound.dol.gov/",
-      "sourceUrl": "https://lostandfound.dol.gov/",
       "lastVerified": "2026-12-30",
       "status": "ok"
     },
@@ -741,19 +715,6 @@
       "url": "https://ncua.gov/support-services/conservatorships-liquidations/unclaimed-deposits",
       "sourceUrl": "https://ncua.gov/support-services/conservatorships-liquidations/unclaimed-deposits",
       "lastVerified": "2026-12-30",
-      "status": "ok"
-    },
-    {
-      "id": "naic-life-policy",
-      "scope": "federal",
-      "state": null,
-      "order": 7,
-      "title": "Life insurance of someone who died",
-      "who": "Beneficiaries of someone who died and may have had a life insurance policy or annuity.",
-      "need": "Details from the death certificate. The NAIC locator request is free.",
-      "url": "https://eapps.naic.org/life-policy-locator/#/welcome",
-      "sourceUrl": "https://eapps.naic.org/life-policy-locator/#/welcome",
-      "lastVerified": "2026-12-02",
       "status": "ok"
     },
     {

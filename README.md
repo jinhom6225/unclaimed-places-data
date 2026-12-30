@@ -43,7 +43,7 @@ URL을 바꿀 때는 근거(접속일, 최종 도착 URL, 상태)를 `ops/eviden
 | `state` | `state`면 50개 주 + DC 코드 중 하나, **코드마다 정확히 1개(51개 모두 필수)**. `federal`이면 `null` |
 | `order` | 0 이상 정수. 연방 묶음 표시 순서(연방 안에서 중복 없음, MissingMoney = 0). 주는 0 |
 | `title` / `who` / `need` | 비어 있지 않은 문장, 각 60 / 120 / 160자 이하, 금지 표현 없음 |
-| `url` / `sourceUrl` | `https://`, 호스트 이름(IP·userinfo·포트 없음), 2048자 이하. `sourceUrl`은 .gov 근거 페이지(위탁 도메인·MissingMoney·NAIC는 주 .gov 또는 USA.gov) |
+| `url` / `sourceUrl` | `https://`, 호스트 이름(IP·userinfo·포트 없음), 2048자 이하. `sourceUrl` = `url`(2026-12-30부터: 앱이 여는 곳과 출처 표시를 같게). 주 51곳은 모두 USA.gov 페이지. **주소를 바꾸면 앱의 Play 설명도 함께 고친다**(앱 `test/structure/store_listing_test.dart`) |
 | `lastVerified` | 마지막으로 확인한 날 `YYYY-MM-DD`(서울 날짜), 미래 아님 |
 | `status` | `ok` · `moved`(사람이 이미 `url`을 고침, 앱은 보통처럼 보임) · `down`(앱은 "Temporarily unavailable — check later") |
 

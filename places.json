@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T19:41:03Z",
+  "generatedAt": "2026-12-30T07:13:54Z",
   "places": [
     {
       "id": "st-al",
@@ -9,10 +9,10 @@
       "order": 0,
       "title": "Alabama unclaimed property",
       "who": "Anyone who lived, worked, or did business in Alabama.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://unclaimed.alabama.gov/",
-      "sourceUrl": "https://unclaimed.alabama.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Alabama. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -22,10 +22,10 @@
       "order": 0,
       "title": "Alaska unclaimed property",
       "who": "Anyone who lived, worked, or did business in Alaska.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://unclaimedproperty.alaska.gov/",
-      "sourceUrl": "https://unclaimedproperty.alaska.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Alaska. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -35,10 +35,10 @@
       "order": 0,
       "title": "Arizona unclaimed property",
       "who": "Anyone who lived, worked, or did business in Arizona.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://azdor.gov/unclaimed-property/",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Arizona. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
       "sourceUrl": "https://www.usa.gov/unclaimed-money",
-      "lastVerified": "2026-12-02",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -48,10 +48,10 @@
       "order": 0,
       "title": "Arkansas unclaimed property",
       "who": "Anyone who lived, worked, or did business in Arkansas.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://auditor.ar.gov/",
-      "sourceUrl": "https://auditor.ar.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Arkansas. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -61,10 +61,10 @@
       "order": 0,
       "title": "California unclaimed property",
       "who": "Anyone who lived, worked, or did business in California.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://sco.ca.gov/upd_msg.html",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick California. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
       "sourceUrl": "https://www.usa.gov/unclaimed-money",
-      "lastVerified": "2026-12-02",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -74,10 +74,10 @@
       "order": 0,
       "title": "Colorado unclaimed property",
       "who": "Anyone who lived, worked, or did business in Colorado.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://unclaimedproperty.colorado.gov/",
-      "sourceUrl": "https://unclaimedproperty.colorado.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Colorado. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -87,10 +87,10 @@
       "order": 0,
       "title": "Connecticut unclaimed property",
       "who": "Anyone who lived, worked, or did business in Connecticut.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://ctbiglist.gov/",
-      "sourceUrl": "https://ctbiglist.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Connecticut. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -100,10 +100,10 @@
       "order": 0,
       "title": "Delaware unclaimed property",
       "who": "Anyone who lived, worked, or did business in Delaware.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://unclaimedproperty.delaware.gov/",
-      "sourceUrl": "https://unclaimedproperty.delaware.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Delaware. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -113,10 +113,10 @@
       "order": 0,
       "title": "District of Columbia unclaimed property",
       "who": "Anyone who lived, worked, or did business in District of Columbia.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://unclaimedproperty.dc.gov/",
-      "sourceUrl": "https://unclaimedproperty.dc.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick District of Columbia. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -126,10 +126,10 @@
       "order": 0,
       "title": "Florida unclaimed property",
       "who": "Anyone who lived, worked, or did business in Florida.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://claimyourcashfl.gov/",
-      "sourceUrl": "https://claimyourcashfl.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Florida. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -139,10 +139,10 @@
       "order": 0,
       "title": "Georgia unclaimed property",
       "who": "Anyone who lived, worked, or did business in Georgia.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://dor.georgia.gov/unclaimed-property",
-      "sourceUrl": "https://dor.georgia.gov/unclaimed-property",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Georgia. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -152,10 +152,10 @@
       "order": 0,
       "title": "Hawaii unclaimed property",
       "who": "Anyone who lived, worked, or did business in Hawaii.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://budget.hawaii.gov/finance/unclaimedproperty/",
-      "sourceUrl": "https://budget.hawaii.gov/finance/unclaimedproperty/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Hawaii. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -165,10 +165,10 @@
       "order": 0,
       "title": "Idaho unclaimed property",
       "who": "Anyone who lived, worked, or did business in Idaho.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://yourmoney.idaho.gov/",
-      "sourceUrl": "https://yourmoney.idaho.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Idaho. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -178,10 +178,10 @@
       "order": 0,
       "title": "Illinois unclaimed property",
       "who": "Anyone who lived, worked, or did business in Illinois.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://icash.illinoistreasurer.gov/",
-      "sourceUrl": "https://icash.illinoistreasurer.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Illinois. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -191,10 +191,10 @@
       "order": 0,
       "title": "Indiana unclaimed property",
       "who": "Anyone who lived, worked, or did business in Indiana.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://indianaunclaimed.gov/",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Indiana. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
       "sourceUrl": "https://www.usa.gov/unclaimed-money",
-      "lastVerified": "2026-12-02",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -204,10 +204,10 @@
       "order": 0,
       "title": "Iowa unclaimed property",
       "who": "Anyone who lived, worked, or did business in Iowa.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://www.iowatreasurer.gov/for-citizens/great-iowa-treasure-hunt",
-      "sourceUrl": "https://www.iowatreasurer.gov/for-citizens/great-iowa-treasure-hunt",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Iowa. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -217,10 +217,10 @@
       "order": 0,
       "title": "Kansas unclaimed property",
       "who": "Anyone who lived, worked, or did business in Kansas.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://kansascash.ks.gov/",
-      "sourceUrl": "https://kansascash.ks.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Kansas. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -230,10 +230,10 @@
       "order": 0,
       "title": "Kentucky unclaimed property",
       "who": "Anyone who lived, worked, or did business in Kentucky.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://treasury.ky.gov/Pages/index.aspx",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Kentucky. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
       "sourceUrl": "https://www.usa.gov/unclaimed-money",
-      "lastVerified": "2026-12-02",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -243,10 +243,10 @@
       "order": 0,
       "title": "Louisiana unclaimed property",
       "who": "Anyone who lived, worked, or did business in Louisiana.",
-      "need": "Your name and past addresses. This state program runs on a non-.gov site; the source link is the state's .gov page.",
-      "url": "https://lacashclaim.org/",
-      "sourceUrl": "https://www.treasury.la.gov/divisions",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Louisiana. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -256,10 +256,10 @@
       "order": 0,
       "title": "Maine unclaimed property",
       "who": "Anyone who lived, worked, or did business in Maine.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://www.maineunclaimedproperty.gov/",
-      "sourceUrl": "https://www.maineunclaimedproperty.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Maine. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -269,10 +269,10 @@
       "order": 0,
       "title": "Maryland unclaimed property",
       "who": "Anyone who lived, worked, or did business in Maryland.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://www.claimitmd.gov/",
-      "sourceUrl": "https://www.claimitmd.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Maryland. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -282,10 +282,10 @@
       "order": 0,
       "title": "Massachusetts unclaimed property",
       "who": "Anyone who lived, worked, or did business in Massachusetts.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://www.findmassmoney.gov/",
-      "sourceUrl": "https://www.findmassmoney.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Massachusetts. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -295,10 +295,10 @@
       "order": 0,
       "title": "Michigan unclaimed property",
       "who": "Anyone who lived, worked, or did business in Michigan.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://unclaimedproperty.michigan.gov/",
-      "sourceUrl": "https://unclaimedproperty.michigan.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Michigan. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -308,10 +308,10 @@
       "order": 0,
       "title": "Minnesota unclaimed property",
       "who": "Anyone who lived, worked, or did business in Minnesota.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://mn.gov/commerce/consumers/your-money/find-missing-money/",
-      "sourceUrl": "https://mn.gov/commerce/consumers/your-money/find-missing-money/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Minnesota. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -321,10 +321,10 @@
       "order": 0,
       "title": "Mississippi unclaimed property",
       "who": "Anyone who lived, worked, or did business in Mississippi.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://treasury.ms.gov/for-citizens/unclaimed-property/",
-      "sourceUrl": "https://treasury.ms.gov/for-citizens/unclaimed-property/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Mississippi. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -334,10 +334,10 @@
       "order": 0,
       "title": "Missouri unclaimed property",
       "who": "Anyone who lived, worked, or did business in Missouri.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://treasurer.mo.gov/UnclaimedProperty/en/",
-      "sourceUrl": "https://treasurer.mo.gov/UnclaimedProperty/en/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Missouri. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -347,10 +347,10 @@
       "order": 0,
       "title": "Montana unclaimed property",
       "who": "Anyone who lived, worked, or did business in Montana.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://revenue.mt.gov/",
-      "sourceUrl": "https://revenue.mt.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Montana. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -360,10 +360,10 @@
       "order": 0,
       "title": "Nebraska unclaimed property",
       "who": "Anyone who lived, worked, or did business in Nebraska.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://treasurer.nebraska.gov/up/",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Nebraska. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
       "sourceUrl": "https://www.usa.gov/unclaimed-money",
-      "lastVerified": "2026-12-02",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -373,10 +373,10 @@
       "order": 0,
       "title": "Nevada unclaimed property",
       "who": "Anyone who lived, worked, or did business in Nevada.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://www.nevadatreasurer.gov/Unclaimed_Property/UP_Home/",
-      "sourceUrl": "https://www.nevadatreasurer.gov/Unclaimed_Property/UP_Home/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Nevada. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -386,10 +386,10 @@
       "order": 0,
       "title": "New Hampshire unclaimed property",
       "who": "Anyone who lived, worked, or did business in New Hampshire.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://www.findnhmoney.gov/",
-      "sourceUrl": "https://www.findnhmoney.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick New Hampshire. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -399,10 +399,10 @@
       "order": 0,
       "title": "New Jersey unclaimed property",
       "who": "Anyone who lived, worked, or did business in New Jersey.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://www.nj.gov/treasury/unclaimed-property/",
-      "sourceUrl": "https://www.nj.gov/treasury/unclaimed-property/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick New Jersey. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -412,10 +412,10 @@
       "order": 0,
       "title": "New Mexico unclaimed property",
       "who": "Anyone who lived, worked, or did business in New Mexico.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://www.tax.newmexico.gov/individuals/what-is-unclaimed-property/search-unclaimed-property/",
-      "sourceUrl": "https://www.tax.newmexico.gov/individuals/what-is-unclaimed-property/search-unclaimed-property/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick New Mexico. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -425,10 +425,10 @@
       "order": 0,
       "title": "New York unclaimed property",
       "who": "Anyone who lived, worked, or did business in New York.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://www.osc.ny.gov/ouf/index.htm",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick New York. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
       "sourceUrl": "https://www.usa.gov/unclaimed-money",
-      "lastVerified": "2026-12-02",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -438,10 +438,10 @@
       "order": 0,
       "title": "North Carolina unclaimed property",
       "who": "Anyone who lived, worked, or did business in North Carolina.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://www.nccash.gov/",
-      "sourceUrl": "https://www.nccash.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick North Carolina. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -451,10 +451,10 @@
       "order": 0,
       "title": "North Dakota unclaimed property",
       "who": "Anyone who lived, worked, or did business in North Dakota.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://www.land.nd.gov/UnclaimedProperty/",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick North Dakota. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
       "sourceUrl": "https://www.usa.gov/unclaimed-money",
-      "lastVerified": "2026-12-02",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -464,10 +464,10 @@
       "order": 0,
       "title": "Ohio unclaimed property",
       "who": "Anyone who lived, worked, or did business in Ohio.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://com.ohio.gov/unfd/",
-      "sourceUrl": "https://com.ohio.gov/unfd/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Ohio. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -477,10 +477,10 @@
       "order": 0,
       "title": "Oklahoma unclaimed property",
       "who": "Anyone who lived, worked, or did business in Oklahoma.",
-      "need": "Your name and past addresses. This state program runs on a non-.gov site; the source link is the state's .gov page.",
-      "url": "https://www.oktreasure.com/",
-      "sourceUrl": "https://oklahoma.gov/treasurer/unclaimed-property.html",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Oklahoma. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -490,10 +490,10 @@
       "order": 0,
       "title": "Oregon unclaimed property",
       "who": "Anyone who lived, worked, or did business in Oregon.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://unclaimed.oregon.gov/",
-      "sourceUrl": "https://unclaimed.oregon.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Oregon. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -503,10 +503,10 @@
       "order": 0,
       "title": "Pennsylvania unclaimed property",
       "who": "Anyone who lived, worked, or did business in Pennsylvania.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://www.patreasury.gov/",
-      "sourceUrl": "https://www.patreasury.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Pennsylvania. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -516,10 +516,10 @@
       "order": 0,
       "title": "Rhode Island unclaimed property",
       "who": "Anyone who lived, worked, or did business in Rhode Island.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://www.findrimoney.gov/",
-      "sourceUrl": "https://www.findrimoney.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Rhode Island. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -529,10 +529,10 @@
       "order": 0,
       "title": "South Carolina unclaimed property",
       "who": "Anyone who lived, worked, or did business in South Carolina.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://treasurer.sc.gov/what-we-do/for-citizens/unclaimed-property-program/",
-      "sourceUrl": "https://treasurer.sc.gov/what-we-do/for-citizens/unclaimed-property-program/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick South Carolina. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -542,10 +542,10 @@
       "order": 0,
       "title": "South Dakota unclaimed property",
       "who": "Anyone who lived, worked, or did business in South Dakota.",
-      "need": "Your name and past addresses. This state program runs on a non-.gov site; the source link is the state's .gov page.",
-      "url": "https://southdakota.findyourunclaimedproperty.com/",
-      "sourceUrl": "https://cash.sd.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick South Dakota. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -555,10 +555,10 @@
       "order": 0,
       "title": "Tennessee unclaimed property",
       "who": "Anyone who lived, worked, or did business in Tennessee.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://treasury.tn.gov/Unclaimed-Property/Claim-Unclaimed-Property/Find-Your-Missing-Money",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Tennessee. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
       "sourceUrl": "https://www.usa.gov/unclaimed-money",
-      "lastVerified": "2026-12-02",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -568,10 +568,10 @@
       "order": 0,
       "title": "Texas unclaimed property",
       "who": "Anyone who lived, worked, or did business in Texas.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://www.claimittexas.gov/",
-      "sourceUrl": "https://www.claimittexas.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Texas. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -581,10 +581,10 @@
       "order": 0,
       "title": "Utah unclaimed property",
       "who": "Anyone who lived, worked, or did business in Utah.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://mycash.utah.gov/",
-      "sourceUrl": "https://mycash.utah.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Utah. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -594,10 +594,10 @@
       "order": 0,
       "title": "Vermont unclaimed property",
       "who": "Anyone who lived, worked, or did business in Vermont.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://www.vermonttreasurer.gov/content/unclaimed-property",
-      "sourceUrl": "https://www.vermonttreasurer.gov/content/unclaimed-property",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Vermont. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -607,10 +607,10 @@
       "order": 0,
       "title": "Virginia unclaimed property",
       "who": "Anyone who lived, worked, or did business in Virginia.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://www.vamoneysearch.gov/",
-      "sourceUrl": "https://www.vamoneysearch.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Virginia. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -620,10 +620,10 @@
       "order": 0,
       "title": "Washington unclaimed property",
       "who": "Anyone who lived, worked, or did business in Washington.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://ucp.dor.wa.gov/",
-      "sourceUrl": "https://ucp.dor.wa.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Washington. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -633,10 +633,10 @@
       "order": 0,
       "title": "West Virginia unclaimed property",
       "who": "Anyone who lived, worked, or did business in West Virginia.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://wvtreasury.gov/",
-      "sourceUrl": "https://wvtreasury.gov/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick West Virginia. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -646,10 +646,10 @@
       "order": 0,
       "title": "Wisconsin unclaimed property",
       "who": "Anyone who lived, worked, or did business in Wisconsin.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://www.revenue.wi.gov/Pages/UnclaimedProperty/Home.aspx",
-      "sourceUrl": "https://www.revenue.wi.gov/Pages/UnclaimedProperty/Home.aspx",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Wisconsin. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -659,10 +659,10 @@
       "order": 0,
       "title": "Wyoming unclaimed property",
       "who": "Anyone who lived, worked, or did business in Wyoming.",
-      "need": "Your name and past addresses in the state. Searching and claiming is free on the state's official site.",
-      "url": "https://statetreasurer.wyo.gov/unclaimed-property/",
-      "sourceUrl": "https://statetreasurer.wyo.gov/unclaimed-property/",
-      "lastVerified": "2026-12-02",
+      "need": "On USA.gov, open the link to your state's unclaimed property office, then pick Wyoming. Searching there is free.",
+      "url": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -674,7 +674,7 @@
       "who": "Most states (not all) — also check each state's own site.",
       "need": "Your name and the states you lived in. A multi-state search backed by NAUPA; claims go to each state.",
       "url": "https://www.missingmoney.com/",
-      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://www.missingmoney.com/",
       "lastVerified": "2026-12-02",
       "status": "ok"
     },
@@ -687,8 +687,8 @@
       "who": "People who had tax withheld but did not file a federal return in the last 3 years.",
       "need": "File that year's Form 1040 within 3 years of its due date. The IRS may hold the refund or apply it to debts.",
       "url": "https://www.irs.gov/filing/time-you-can-claim-a-credit-or-refund",
-      "sourceUrl": "https://www.irs.gov/newsroom/time-is-running-out-to-claim-1-point-2-billion-in-refunds-for-tax-year-2022-taxpayers-face-april-15-deadline",
-      "lastVerified": "2026-12-02",
+      "sourceUrl": "https://www.irs.gov/filing/time-you-can-claim-a-credit-or-refund",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -700,8 +700,8 @@
       "who": "People who left a private employer or union plan, such as a 401(k) or a pension.",
       "need": "A Login.gov account with ID check. The Labor Department database lists plan contacts, not balances.",
       "url": "https://lostandfound.dol.gov/",
-      "sourceUrl": "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/fact-sheets/retirement-savings-lost-and-found-information-collection-request",
-      "lastVerified": "2026-12-02",
+      "sourceUrl": "https://lostandfound.dol.gov/",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -712,9 +712,9 @@
       "title": "Pensions from plans that ended",
       "who": "People owed a pension from a private plan that ended, and their beneficiaries.",
       "need": "Last name and the last 4 digits of the SSN on the PBGC site. A match still needs a call to confirm.",
-      "url": "https://www.pbgc.gov/wr/find-unclaimed-retirement-benefits",
-      "sourceUrl": "https://www.pbgc.gov/wr/find-unclaimed-retirement-benefits",
-      "lastVerified": "2026-12-02",
+      "url": "https://www.pbgc.gov/workers-retirees/find-unclaimed-retirement-benefits/search-unclaimed",
+      "sourceUrl": "https://www.pbgc.gov/workers-retirees/find-unclaimed-retirement-benefits/search-unclaimed",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -727,7 +727,7 @@
       "need": "Your name or a check number on the FDIC site. After 18 months, unclaimed deposits may move to your state.",
       "url": "https://closedbanks.fdic.gov/funds/",
       "sourceUrl": "https://closedbanks.fdic.gov/funds/",
-      "lastVerified": "2026-12-02",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -738,22 +738,9 @@
       "title": "Deposits at closed credit unions",
       "who": "Members of a credit union that was closed.",
       "need": "Look through the NCUA list of unclaimed deposits for your name.",
-      "url": "https://www.ncua.gov/support-services/conservatorships-liquidations/unclaimed-deposits",
-      "sourceUrl": "https://www.ncua.gov/support-services/conservatorships-liquidations/unclaimed-deposits",
-      "lastVerified": "2026-12-02",
-      "status": "ok"
-    },
-    {
-      "id": "hud-fha-refunds",
-      "scope": "federal",
-      "state": null,
-      "order": 6,
-      "title": "FHA mortgage insurance refunds",
-      "who": "People who had an FHA-insured home loan.",
-      "need": "Your last name or FHA case number on the HUD site.",
-      "url": "https://entp.hud.gov/dsrs/refunds/",
-      "sourceUrl": "https://www.usa.gov/unclaimed-money",
-      "lastVerified": "2026-12-02",
+      "url": "https://ncua.gov/support-services/conservatorships-liquidations/unclaimed-deposits",
+      "sourceUrl": "https://ncua.gov/support-services/conservatorships-liquidations/unclaimed-deposits",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -765,7 +752,7 @@
       "who": "Beneficiaries of someone who died and may have had a life insurance policy or annuity.",
       "need": "Details from the death certificate. The NAIC locator request is free.",
       "url": "https://eapps.naic.org/life-policy-locator/#/welcome",
-      "sourceUrl": "https://www.usa.gov/unclaimed-money",
+      "sourceUrl": "https://eapps.naic.org/life-policy-locator/#/welcome",
       "lastVerified": "2026-12-02",
       "status": "ok"
     },
@@ -777,9 +764,9 @@
       "title": "Older VA life insurance",
       "who": "Veterans who had older VA life insurance, and their beneficiaries.",
       "need": "Your last name (and first name) on the VA site.",
-      "url": "https://www.insurance.va.gov/UnclaimedFunds",
-      "sourceUrl": "https://www.insurance.va.gov/UnclaimedFunds",
-      "lastVerified": "2026-12-02",
+      "url": "https://www.insurance.va.gov/UnclaimedFunds/Search",
+      "sourceUrl": "https://www.insurance.va.gov/UnclaimedFunds/Search",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     },
     {
@@ -791,8 +778,8 @@
       "who": "Owners of paper U.S. savings bonds that were lost, stolen, or destroyed.",
       "need": "File FS Form 1048 with the Treasury. The old bond search tool closed on Sep 30, 2025.",
       "url": "https://www.treasurydirect.gov/savings-bonds/manage-bonds/lost-stolen-destroyed-ee-or-i-bonds/",
-      "sourceUrl": "https://www.treasurydirect.gov/savings-bonds/treasury-hunt/",
-      "lastVerified": "2026-12-02",
+      "sourceUrl": "https://www.treasurydirect.gov/savings-bonds/manage-bonds/lost-stolen-destroyed-ee-or-i-bonds/",
+      "lastVerified": "2026-12-30",
       "status": "ok"
     }
   ]
